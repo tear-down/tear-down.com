@@ -54,7 +54,7 @@ There is no test suite, linter, or TypeScript setup. Validation = `yarn build` (
 - **Never commit directly to `master`** — it only receives changes through merged PRs. Start from an up-to-date `master` and work on a dedicated branch (`feat/...`, `fix/...`, `chore/...`)
 - Keep a change set in **one focused commit** on that branch — no "WIP" or fixup noise
 - Run `yarn build` before committing (it must pass)
-- Push the branch and open a PR against `master`; CI builds the PR as a dry run. PRs are squash-merged: the PR title becomes the single commit on `master` with a `(#N)` suffix, so title it as a Conventional Commit subject
+- Push the branch and open a PR against `master`; CI builds the PR and deploys a preview to Cloudflare Pages. PRs are squash-merged: the PR title becomes the single commit on `master` with a `(#N)` suffix, so title it as a Conventional Commit subject
 - Agents: create the branch and commit there; do not push or open a PR unless the user asks
 
 ## Commits
@@ -66,6 +66,7 @@ There is no test suite, linter, or TypeScript setup. Validation = `yarn build` (
 
 - `.github/workflows/publish.yml`:
   - **push to `master`** → build and deploy to **GitHub Pages** (tear-down.com)
-  - **PRs targeting `master`** → build only (a dry run; no preview deploy)
+  - **PRs targeting `master`** → build and deploy a preview to **Cloudflare Pages** at `https://pr-<N>.tear-down.pages.dev` (the link is added to the job summary; dependabot PRs are excluded)
+  - Cloudflare preview deploys require the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repo secrets; without them the preview step fails
   - CI uses Node 24 with the `yarn` cache enabled
 - Dependabot opens daily grouped dependency updates for npm and GitHub Actions (single group for everything)
