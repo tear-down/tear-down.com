@@ -62,6 +62,31 @@ const config = {
                 docId: "dji/index",
                 label: "DJI",
               },
+              {
+                type: "doc",
+                docId: "ht-instruments/index",
+                label: "HT Instruments",
+              },
+              {
+                type: "doc",
+                docId: "kurtz-ersa/index",
+                label: "Kurtz Ersa",
+              },
+              {
+                type: "doc",
+                docId: "nord/index",
+                label: "Nord",
+              },
+              {
+                type: "doc",
+                docId: "texas-instruments/index",
+                label: "Texas Instruments",
+              },
+              {
+                type: "doc",
+                docId: "yamaha/index",
+                label: "Yamaha",
+              },
             ],
           },
           {

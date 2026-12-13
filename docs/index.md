@@ -7,22 +7,24 @@ slug: /
 
 # About
 
-We at **tear•down** love to explore the internals of electronics devices.
+At **tear•down**, we love exploring the internals of electronic devices.
 
 ## We aim to
 
-- ✅ Investigate and promote state of the art schematic solutions
-- ✅ Find new applications for useful things
-- ✅ Fill the lack of information about some undocumented components
+- ✅ Investigate and promote state-of-the-art schematic solutions
+- ✅ Find new applications for useful parts
+- ✅ Fill the gaps in publicly available information about undocumented components
+- ✅ Document file formats
+- ✅ Document protocols
 
 ## We don't aim to
 
-- ❌ Violate patents and intellectual property of third parties
-- ❌ Make you to break warranty terms and conditions
-- ❌ Do any harm to anyone
+- ❌ Infringe patents or other intellectual property of third parties
+- ❌ Encourage anyone to break warranty terms and conditions
+- ❌ Harm anyone
 
 :::caution
 
-All content provided is for informational purposes only.
+All content is provided for informational purposes only.
 
 :::
